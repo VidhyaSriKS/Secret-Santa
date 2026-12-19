@@ -1,6 +1,6 @@
 # Secret Santa, Sorted
 
-Run a private Secret Santa gift exchange with off-limits pairs (like couples) and minimal-shift dropout repair—without leaking assignments, even to the organizer.
+Run a private Secret Santa gift exchange with off-limits pairs and minimal-shift dropout repair—without leaking assignments, even to the organizer.
 
 ## Problem
 
