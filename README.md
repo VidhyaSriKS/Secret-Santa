@@ -5,7 +5,7 @@ A Secret Santa app for friends in different cities. Set a budget, share wishlist
 Built for **Amazon Winter Hacks** with AWS Amplify, Cognito, Lambda and DynamoDB.
 
 **Live demo:** https://secret-santa-86a0zm.amplify.app
-**Demo video:** `<add link>`
+**Demo video:** https://youtu.be/bl3tj_CV6KU?si=E1BbQW2sqKp1cdwq
 
 ---
 
@@ -81,7 +81,7 @@ flowchart LR
 
 | Check | Result |
 |---|---|
-| Member cannot list the Assignment table | `<pass/fail>` |
+| Member cannot list the Assignment table | Pass (`Not Authorized to access listAssignments on type Query`) |
 | Member cannot read another member's wishlist | `<pass/fail>` |
 | Non-organizer cannot run the draw or remove a member | `<pass/fail>` |
 | Organizer screen and network responses contain no pairs | `<pass/fail>` |

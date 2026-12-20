@@ -220,6 +220,20 @@ export function GroupView({ groupId, userId, onBack }: GroupViewProps) {
 
       {myMember?.status === "active" && <WishlistCard groupId={groupId} userId={userId} />}
 
+      {!isOrganizer && !isDrawn && myMember?.status === "active" && (
+        <section className="card">
+          <h2>Waiting for Organizer</h2>
+          <p className="card-hint">
+            Only{" "}
+            <strong>
+              {members.find(m => m.userId === group.organizerId)?.displayName ?? "the organizer"}
+            </strong>{" "}
+            can set exclusions and run the draw. Once they run it, click <strong>Refresh</strong>{" "}
+            above to reveal your recipient.
+          </p>
+        </section>
+      )}
+
       {isOrganizer && !isDrawn && (
         <>
           <ExclusionsCard
